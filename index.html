@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<!-- Golden Hour portfolio template. Copyright (c) 2026 Daniel Obeng, danielobeng.dev. MIT licence. -->
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+
+<!-- Change these four lines. Search engines and shared links read them, and they can't read content.js. -->
+<title>Bram Solano, photographer</title>
+<meta name="description" content="Bram Solano photographs weddings, travel and wide places, outdoors, by whatever light turns up.">
+<meta property="og:title" content="Bram Solano, photographer">
+<meta property="og:description" content="People and places, photographed outdoors, from first light to last.">
+
+<!-- For a picture on shared links, put your site's full address here and remove the arrows around the line. -->
+<!-- <meta property="og:image" content="https://yoursite.com/images/preview.jpg"> -->
+
+<meta name="theme-color" content="#2E4384">
+<link rel="icon" href="images/icon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<canvas id="field" aria-hidden="true"></canvas>
+<header id="top"><button id="home"></button><button id="menu-button" aria-haspopup="true" aria-expanded="false" aria-controls="menu">Menu</button></header>
+<div id="menu" hidden></div>
+<section id="hello"><h1 id="title"></h1><p id="intro"></p><button id="start" class="button main"></button></section>
+<section id="card" inert><p id="when"></p><h2 id="name"></h2><p id="place"></p><p id="by"></p><p id="alt" class="unseen"></p><button id="full" class="button">Full size</button></section>
+<div id="day"><div id="track"><div id="arc"></div><input id="slide" type="range" min="0" step="1" value="0" aria-label="Time of day"></div><div id="moves"><button id="back" aria-label="Earlier photo"></button><span id="clock"></span><button id="next" aria-label="Later photo"></button></div></div>
+<main id="page" hidden></main>
+<dialog id="about"><button class="shut" aria-label="Close"></button><div></div></dialog>
+<dialog id="big"><button class="shut" aria-label="Close"></button><img alt=""><p></p></dialog>
+<p id="says" class="unseen" role="status"></p>
+<noscript><p class="help">This portfolio needs JavaScript. Turn it on in your browser's settings, then reload the page.</p></noscript>
+
+<script src="content.js"></script>
+<script src="lib/three.js"></script>
+<script src="lib/letters.js"></script>
+<script src="field.js"></script>
+<script src="day.js"></script>
+</body>
+</html>
