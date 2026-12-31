@@ -12,6 +12,7 @@ A free portfolio website that takes place in one day. Your name stands in a fiel
 - **Drag the sun.** The arc at the bottom is the whole day, with a dot for each photo.
 - **Photos stay true.** The light plays on everything except your pictures. "Full size" shows the original file.
 - **One file to edit.** Your words and photos are listed in `content.js`. You don't need to know any 3D.
+- **Made for thumbs.** One swipe walks to the next photo, up or sideways. Tap a photo to see it full size.
 - **Everyone can use it.** It works on phones and with a keyboard, and respects reduced motion. People without 3D get the same photos on a well-made ordinary page.
 - **No build step, no tracking**, and nothing loaded from other sites.
 
