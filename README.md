@@ -1,5 +1,7 @@
 # Golden Hour: a 3D portfolio for outdoor photographers
 
+**[Try it live](https://blvckmen.github.io/golden-portfolio/)**, on a phone or a computer.
+
 A free portfolio website that takes place in one day. Your name stands in a field at sunrise. As people scroll, they walk past your photos, printed giant and planted in the grass, while the sun crosses the sky and the light changes on everything.
 
 ![Large white letters standing in a field of flowers and grass at sunrise](images/preview.jpg)
